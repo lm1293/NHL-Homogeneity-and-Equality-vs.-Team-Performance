@@ -1,5 +1,5 @@
 # NHL-Homogeneity-and-Equality-vs.-Team-Performance
-Code to clean and analyze NHL equality and homogeneity data (wage distribution, age distribution, etc.) vs. team performance
+Python code compatible with Jupyter Notebooks to clean and analyze NHL equality and homogeneity data (wage distribution, age distribution, etc.) vs. team performance
 
 This repository helps with analysis of NHL data in hopes of reducing fragmentation for future projects. The code is compatible with data downloaded from Spotrac.com and MoneyPuck.com (for non-commercial purposes and as authorized on their websites) and has the following functions:
 
